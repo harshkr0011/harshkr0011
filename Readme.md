@@ -205,12 +205,22 @@ A startup ecosystem featuring AI-powered idea validation, mentorship, project pu
 ## 📊 GitHub Activity
 
 
+
+---
+
+## 📊 GitHub Activity
+
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harshkr0011&theme=github_dark" width="100%" alt="GitHub Profile Summary"/>
+### Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=harshkr0011&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Activity Graph"/>
+
+### Contribution Summary
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harshkr0011&theme=github_dark" width="100%" alt="GitHub Contribution Summary"/>
 
 </div>
-
 
 ---
 
