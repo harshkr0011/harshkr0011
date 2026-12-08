@@ -200,16 +200,6 @@ A startup ecosystem featuring AI-powered idea validation, mentorship, project pu
 ---
 
 
----
-
-## 📊 GitHub Activity
-
-
-
----
-
-## 📊 GitHub Activity
-
 
 ---
 
@@ -217,15 +207,25 @@ A startup ecosystem featuring AI-powered idea validation, mentorship, project pu
 
 <div align="center">
 
-### 📈 Contribution Overview
+### 🚀 Contribution Overview
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harshkr0011&theme=github_dark" width="100%" alt="GitHub Contribution Overview"/>
 
 <br/><br/>
 
-### 💻 GitHub Statistics
+### 📈 GitHub Statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=harshkr0011&show_icons=true&theme=github_dark&hide_border=true&count_private=true&rank_icon=github" width="100%" alt="GitHub Statistics"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harshkr0011&theme=github_dark" width="49%" alt="GitHub Statistics"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=harshkr0011&theme=github_dark&utcOffset=5.5" width="49%" alt="Productive Time"/>
+
+<br/><br/>
+
+### 💻 Most Used Languages
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harshkr0011&theme=github_dark" width="49%" alt="Most Used Languages"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harshkr0011&theme=github_dark" width="49%" alt="Repositories by Language"/>
 
 </div>
 
