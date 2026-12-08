@@ -139,8 +139,8 @@ Tech: Next.js, TypeScript, Three.js, Framer Motion, Genkit.
 🧩 LeetCode — Problem Solving
 
 <div align="center"><a href="YOUR_LEETCODE_PROFILE_URL">
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?ext=heatmap&theme=dark" width="95%" alt="LeetCode submission heatmap"/>
-</a><a href="YOUR_LEETCODE_PROFILE_URL">
+<img src="https://leetcard.jacoblin.cool/harshkr0011?ext=heatmap&theme=dark" width="95%" alt="LeetCode submission heatmap"/>
+</a><a href="https://leetcode.com/u/Harshkr0011/" >
 <img src="https://img.shields.io/badge/LeetCode-View%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a></div>---
 
