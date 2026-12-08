@@ -204,15 +204,13 @@ A startup ecosystem featuring AI-powered idea validation, mentorship, project pu
 
 ## 📊 GitHub Activity
 
+
 <div align="center">
 
-<a href="https://github.com/harshkr0011">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=harshkr0011&bg_color=0d1117&color=58a6ff&line=7c3aed&point=00d4ff&area=true&hide_border=true&custom_title=Harsh's%20Contribution%20Graph" width="100%" alt="Harsh's GitHub Activity Graph"/>
-
-</a>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harshkr0011&theme=github_dark" width="100%" alt="GitHub Profile Summary"/>
 
 </div>
+
 
 ---
 
