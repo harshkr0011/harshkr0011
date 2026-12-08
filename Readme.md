@@ -1,7 +1,8 @@
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,25:1D4ED8,60:7C3AED,100:06B6D4&text=HARSH%20KUMAR&fontColor=FFFFFF&fontSize=60&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descAlignY=60&descSize=17&animation=twinkling" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2000&pause=600&color=38BDF8&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;Building+Modern+Web+Applications;AI+%26+Automation+Enthusiast;React+%7C+Next.js+%7C+Node.js+%7C+MongoDB;Turning+Ideas+Into+Real+Products" /><br/><a href="https://github.com/harshkr0011"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" /></a>
 <a href="https://www.linkedin.com/in/harsh-kumar-1b359b21a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
-<a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<a href="https://leetcode.com/u/Harshkr0011/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 <a href="https://portfolio-website-plum-six-99.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel" /></a>
+<a href="mailto:Harshkr0011@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=harshkr0011&style=for-the-badge&color=blueviolet" /></div>---
 
@@ -138,9 +139,9 @@ Tech: Next.js, TypeScript, Three.js, Framer Motion, Genkit.
 
 🧩 LeetCode — Problem Solving
 
-<div align="center"><a href="YOUR_LEETCODE_PROFILE_URL">
-<img src="https://leetcard.jacoblin.cool/harshkr0011?ext=heatmap&theme=dark" width="95%" alt="LeetCode submission heatmap"/>
-</a><a href="https://leetcode.com/u/Harshkr0011/" >
+<div align="center"><a href="https://leetcode.com/u/Harshkr0011/">
+<img src="https://leetcard.jacoblin.cool/Harshkr0011?ext=heatmap&theme=dark" width="95%" alt="LeetCode submission heatmap"/>
+</a><a href="https://leetcode.com/u/Harshkr0011/">
 <img src="https://img.shields.io/badge/LeetCode-View%20My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a></div>---
 
@@ -159,6 +160,7 @@ Fourth Year
 🤝 Let's Connect
 
 <div align="center"><a href="https://www.linkedin.com/in/harsh-kumar-1b359b21a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
+<a href="https://leetcode.com/u/Harshkr0011/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode" /></a>
 <a href="https://portfolio-website-plum-six-99.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel" /></a>
 <a href="mailto:Harshkr0011@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" /></a>
 
